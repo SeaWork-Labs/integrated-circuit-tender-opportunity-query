@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "集成电路招投标商机查询"
+display_name_en: "Integrated Circuit Tender Opportunity Search"
+short_description: "集成电路招中标首页快查，核验型号封装、制程等级、IP流片与渠道追溯"
+description: "查询 MCU 与处理器、存储器、模拟与电源管理、射频、接口与驱动、FPGA、ASIC 与 SoC 等集成电路芯片产品的招中标线索，覆盖芯片批量采购、国产化替代、选型验证批与样品、停产料替代、来料筛选与可靠性试验，以及芯片设计服务、IP 核授权、流片与掩膜、封装测试服务和集成电路设计平台项目。默认全国近30天第1页，按需核验型号与替代关系、封装、制程与电气参数、温度范围与等级、车规或军品航天级认证、原厂授权与渠道、批次追溯、IP 授权范围、流片与封测交付口径、最小起订量、交期、验收及价格口径；区分集成电路产品与服务和半导体晶圆制造封测设备、被动元件与连接器等电子元器件全品类、电子整机成品、IC 卡等应用成品、EDA 纯软件及电气设备，不把设备或软件采购默认归入。分析默认近6个月并披露样本边界，不把关键词命中当确定可投商机。"
+default_prompt: "使用 $integrated-circuit-tender-opportunity-query 查询集成电路招投标商机，默认全国近30天第1页，按需核验型号封装、制程等级、IP 流片和渠道追溯。"
+examples_zh:
+- "查询上海近30天集成电路招投标商机，先展示第1页，按芯片产品、设计服务与流片封测分类。"
+- "核验我提供的 MCU 芯片采购公告，整理型号与替代关系、封装、制程与电气参数、温度等级、车规或军品认证、原厂授权与批次追溯、最小起订量、交期、验收和价格口径。"
+- "分析集成电路招中标情况，未指定时间时默认近6个月，区分芯片产品采购、IP 核与流片服务、国产化替代和封装测试服务，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find integrated circuit tender opportunities in Shanghai from the past 30 days, starting with page one and grouping chip products, design services, and tape-out or packaging and test."
+- "Check my MCU chip procurement notice for part number and substitution, package, process node and electrical parameters, temperature grade, automotive or military qualification, authorized distribution and lot traceability, MOQ, lead time, acceptance and price basis."
+- "Analyze integrated circuit tenders and awards, defaulting to the past six calendar months when unspecified, separating chip purchases, IP and tape-out services, domestic substitution and packaging or test services while disclosing sample and amount-comparability limits."
+interface:
+  display_name: "集成电路招投标商机查询"
+  short_description: "集成电路招中标首页快查，核验型号封装、制程等级、IP流片与渠道追溯"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $integrated-circuit-tender-opportunity-query 查询集成电路招投标商机，默认全国近30天第1页，按需核验型号封装、制程等级、IP 流片和渠道追溯。"
